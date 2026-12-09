@@ -1,0 +1,36 @@
+# Smart Agri RAG — dependencies
+# Install with: pip install -r requirements.txt
+
+# Web interface
+streamlit>=1.36.0
+
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+
+# PDF ingestion
+pypdf>=4.0.0
+pdfplumber>=0.10.0
+
+# Vector store & embeddings
+chromadb>=0.5.0
+sentence-transformers>=2.7.0
+transformers>=4.40.0
+
+# LangChain (optional utilities)
+langchain>=0.2.0
+langchain-community>=0.2.0
+
+# CatBoost yield model
+catboost>=1.2.3
+scikit-learn>=1.3.0
+
+# FastAPI service (optional REST API endpoint)
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Gemini LLM adapter (optional — set GEMINI_API_KEY env var)
+google-generativeai>=0.7.0

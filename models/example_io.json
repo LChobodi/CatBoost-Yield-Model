@@ -1,0 +1,89 @@
+[
+  {
+    "payload": {
+      "crop": "rice",
+      "area_ha": 1.5,
+      "nitrogen_kg_ha": 90.0,
+      "phosphorus_kg_ha": 40.0,
+      "potassium_kg_ha": 40.0,
+      "soil_ph": 6.2,
+      "temperature_c": 28.0,
+      "humidity_pct": 78.0,
+      "rainfall_mm": 1200.0
+    },
+    "encoded_features": {
+      "crop": 9.0,
+      "area": 1.5,
+      "nitrogen": 90.0,
+      "phosphorus": 40.0,
+      "potassium": 40.0,
+      "soil_ph": 6.2,
+      "temperature": 28.0,
+      "humidity": 78.0,
+      "rainfall": 1200.0,
+      "n_rainfall": 108000.0,
+      "temperature_humidity": 2184.0,
+      "p_k": 1600.0,
+      "rainfall_ph": 7440.0
+    },
+    "expected_prediction_t_ha": 5.387073
+  },
+  {
+    "payload": {
+      "crop": "maize",
+      "area_ha": 2.0,
+      "nitrogen_kg_ha": 80.0,
+      "phosphorus_kg_ha": 40.0,
+      "potassium_kg_ha": 40.0,
+      "soil_ph": 6.2,
+      "temperature_c": 28.0,
+      "humidity_pct": 70.0,
+      "rainfall_mm": 850.0
+    },
+    "encoded_features": {
+      "crop": 7.0,
+      "area": 2.0,
+      "nitrogen": 80.0,
+      "phosphorus": 40.0,
+      "potassium": 40.0,
+      "soil_ph": 6.2,
+      "temperature": 28.0,
+      "humidity": 70.0,
+      "rainfall": 850.0,
+      "n_rainfall": 68000.0,
+      "temperature_humidity": 1960.0,
+      "p_k": 1600.0,
+      "rainfall_ph": 5270.0
+    },
+    "expected_prediction_t_ha": 5.931226
+  },
+  {
+    "payload": {
+      "crop": "banana",
+      "area_ha": 1.0,
+      "nitrogen_kg_ha": 120.0,
+      "phosphorus_kg_ha": 50.0,
+      "potassium_kg_ha": 60.0,
+      "soil_ph": 6.5,
+      "temperature_c": 29.0,
+      "humidity_pct": 80.0,
+      "rainfall_mm": 1500.0
+    },
+    "encoded_features": {
+      "crop": 1.0,
+      "area": 1.0,
+      "nitrogen": 120.0,
+      "phosphorus": 50.0,
+      "potassium": 60.0,
+      "soil_ph": 6.5,
+      "temperature": 29.0,
+      "humidity": 80.0,
+      "rainfall": 1500.0,
+      "n_rainfall": 180000.0,
+      "temperature_humidity": 2320.0,
+      "p_k": 3000.0,
+      "rainfall_ph": 9750.0
+    },
+    "expected_prediction_t_ha": 25.629203
+  }
+]

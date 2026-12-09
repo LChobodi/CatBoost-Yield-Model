@@ -1,0 +1,145 @@
+{
+  "model_version": "smart_agri_yield_v1",
+  "trained_at_utc": "2026-12-09T11:23:13.119157+00:00",
+  "feature_columns": [
+    "crop",
+    "area",
+    "nitrogen",
+    "phosphorus",
+    "potassium",
+    "soil_ph",
+    "temperature",
+    "humidity",
+    "rainfall",
+    "n_rainfall",
+    "temperature_humidity",
+    "p_k",
+    "rainfall_ph"
+  ],
+  "cat_features": [
+    "crop"
+  ],
+  "feature_dtypes": {
+    "crop": "int",
+    "area": "float",
+    "nitrogen": "float",
+    "phosphorus": "float",
+    "potassium": "float",
+    "soil_ph": "float",
+    "temperature": "float",
+    "humidity": "float",
+    "rainfall": "float",
+    "n_rainfall": "float",
+    "temperature_humidity": "float",
+    "p_k": "float",
+    "rainfall_ph": "float"
+  },
+  "payload_to_feature_map": {
+    "crop": "crop",
+    "area_ha": "area",
+    "nitrogen_kg_ha": "nitrogen",
+    "phosphorus_kg_ha": "phosphorus",
+    "potassium_kg_ha": "potassium",
+    "soil_ph": "soil_ph",
+    "temperature_c": "temperature",
+    "humidity_pct": "humidity",
+    "rainfall_mm": "rainfall"
+  },
+  "units": {
+    "crop": "integer category code via crop_encoding.json",
+    "area": "hectares (ha)",
+    "nitrogen": "kg/ha",
+    "phosphorus": "kg/ha",
+    "potassium": "kg/ha",
+    "soil_ph": "pH units",
+    "temperature": "degrees Celsius (\u00b0C)",
+    "humidity": "relative humidity (%)",
+    "rainfall": "seasonal rainfall (mm)",
+    "n_rainfall": "nitrogen * rainfall",
+    "temperature_humidity": "temperature * humidity",
+    "p_k": "phosphorus * potassium",
+    "rainfall_ph": "rainfall * soil_ph"
+  },
+  "interactions": {
+    "n_rainfall": "nitrogen * rainfall",
+    "temperature_humidity": "temperature * humidity",
+    "p_k": "phosphorus * potassium",
+    "rainfall_ph": "rainfall * soil_ph"
+  },
+  "training_ranges": {
+    "area": [
+      0.1,
+      10.0
+    ],
+    "nitrogen": [
+      0.0,
+      200.0
+    ],
+    "phosphorus": [
+      0.0,
+      100.0
+    ],
+    "potassium": [
+      0.0,
+      100.0
+    ],
+    "soil_ph": [
+      4.5,
+      8.5
+    ],
+    "temperature": [
+      15.0,
+      40.0
+    ],
+    "humidity": [
+      30.0,
+      100.0
+    ],
+    "rainfall": [
+      200.0,
+      3000.0
+    ]
+  },
+  "deployment_limits": {
+    "area": [
+      0.01,
+      500.0
+    ],
+    "nitrogen": [
+      0.0,
+      400.0
+    ],
+    "phosphorus": [
+      0.0,
+      250.0
+    ],
+    "potassium": [
+      0.0,
+      250.0
+    ],
+    "soil_ph": [
+      3.5,
+      9.5
+    ],
+    "temperature": [
+      0.0,
+      50.0
+    ],
+    "humidity": [
+      5.0,
+      100.0
+    ],
+    "rainfall": [
+      0.0,
+      5000.0
+    ]
+  },
+  "evaluation": {
+    "split": "70% train / 10% early-stop val / 10% calibration / 10% test",
+    "n_total_records": 100000,
+    "test_r2": 0.9802,
+    "test_rmse_t_ha": 1.1106,
+    "test_mae_t_ha": 0.5702,
+    "note": "Trained on synthetic South Asian records per [R1]. R\u00b2 is not percentage accuracy; geographic transfer to Sri Lanka is unvalidated."
+  }
+}

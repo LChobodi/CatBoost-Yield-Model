@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "document_id": "doa_ssfr_soil_2018_en",
+    "title": "Site Specific Fertilizer Recommendation (SSFR) Using Soil Test Kit",
+    "source_file": "doa_soil_test_fertilizer_recommendation_2020_en.pdf.pdf",
+    "publisher": "Department of Agriculture Sri Lanka & FAO (TCP/SRL/3606)",
+    "crop": "general",
+    "crops_covered": "food crops, vegetables, rice, maize",
+    "language": "en",
+    "document_type": "soil_fertilizer",
+    "topic": "soil_test_fertilizer_recommendation",
+    "region": "Sri Lanka",
+    "zone": "general",
+    "irrigation": "general",
+    "publication_date": "2018",
+    "source_url": "https://doa.gov.lk/fertilizer-recommendation/",
+    "accessed_date": "2026-11-22",
+    "rights": "Official DOA/FAO publication; verify redistribution permissions before public hosting",
+    "status": "current",
+    "notes": "Filename contains 2020 but title page states 2018 (FAO-TCP/SRL/3606).",
+    "file_sha256": "979b7bd4d6da3461",
+    "document_content_hash": "522ed0b08d0b2c33"
+  },
+  "pages": [
+    {
+      "page": 2,
+      "text": "SITE SPECIFIC FERTILIZER\nRECOMMENDATION (SSFR) USING\nSOIL TEST KIT\nDevelopment of Site Specific Fertilizer Recommendation (SSFR)\nfor Sustainable Food Crop Production\n(FAO- TCP/SRL /3606)\nDepartment of Agriculture\nMinistry of Agriculture\nin colaboration with\nFood and Agriculture Organization\nof the United Nations (FAO)\n2018",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "330706024be41c85"
+    },
+    {
+      "page": 4,
+      "text": "Technical Collaboration\nMs. N R N Silva Dr. I T Karuneinadhan\nMs. K K K Nawaratne Dr. Wasantha Malaviarahchi\nMr. Ananda Weerawarne Ms. Geethika Rupasinghe\nMs. Dharsani Jayamanne Mr. Thilak Munasinghe\nMs. Amoda Mayakaduwa Ms. Kusala Kumuduni\nMs. Upul Ratnayake\nTechnical Coordination\nMs. Thilini Roshima\nLocal Consultant\nMr. D N Sirisena\nInternational Consultant\nProfessor Mohamed M Hanafi\nProject Coordination and Direction\nDr. Priyantha Weerasinghe\nProject Monitoring and Financing\nFood and Agriculture Organization\nof the United Nations (FAO)\nCover Page\nGayani Dilrukshi Eriyagama\nPage Setting\nMr. Jesu Rathnam\nD.A.G. Jayalath Kumarathunga\nDesigning\nNational Agriculture Information & Communication Centre\nPrinting\nAgriculture Publication Unit",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "c446c478ef6b1659"
+    },
+    {
+      "page": 6,
+      "text": "Table of Contents\nPage\n1 Introduction 1\n2.0 Use of Transchem soil testing kit to test the fertility\ncondition in the soil\n2.1 Collection and preparation of soil samples 3\n2.2 Determination of soil pH suitable for food crops using\nTranschem soil testing kit\n2.3 Determination of phosphorous (P) availability in soils\nusing Transchem soil testing kit\n2.4 Determination of available potassium (K) availability\ncontent in the soils using Transchem soil testing kit\n3.0 Estimation of lime and fertilizer requirement for food\ncrops using the results obtained from Transchem soil 8\ntesting kit\n3.1 Estimation of lime requirement for food crops using\ninformation collected from Transchem soil testing kit.\n3.2 Estimation of P requirement for food crops using soil P\nlevels determined by Transchem soil testing kit\n3.3 Estimation of potassium requirement for food crops using\nsoil K levels determined by Transchem soil testing kit.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "4db409caaf594acc"
+    },
+    {
+      "page": 8,
+      "text": "Figures\nPage\nFigure 1 Transchem Soil Testing Kit 2\nFigure 2 Collection and preparation of soil samples 3\nFigure 3 Schematics diagram for testing soils for pH using\nTrnaschem soil testing kit.\nFigure 4 Colour Variation for different levels of soil PH 4\nFigure 5 Schematics diagram for testing soils for P using\nTrnaschem soil testing kit.\nFigure 6 Colour variation for different levels of soil\nphosphorous\nFigure 7 Schematics diagram for testing soils for K using\nTrnaschem soil testing kit.\nFigure 8 Colour variation for different levels of soil K 7\nTable\n4.0 Reference 11\nTable 1. Phosphorous fertilizer requirement for rice, maize\nand vegetables based on soil P availability data 8\ntested from Transchem soil testing kit.\nTable 2 Potassium fertilizer requirements for rice grown\nin different agro-ecological zones based on K\navailability data tested from Transchem soil testing\nkit.\nTable 3 Potassium fertilizer requirement for maize based\non K availability data tested from Transchem soil 9\ntesting kit.\nTable 4 Potassium fertilizer requirement for vegetables\nbased on K availability data tested from Transchem 10\nsoil testing kit.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "181e43120db576dc"
+    },
+    {
+      "page": 9,
+      "text": "1. Introduction\nFertile soil is essential to obtain a better harvest from food crops. Rain and\ncrop production remove large quantities of elements from soil and make soil\nunfertile. It also causes a decline in soil pH and makes nutrients unavailable\nto plants. On the other hand, accumulation of some elements brought about\nby indiscriminate use of agrochemicals and fertilizer enhances nutrient\naccumulation and causes difficulty in absorbing certain nutrients by plants.\nDeficiency in plant nutrients result in weak and stunted plants. Therefore, proper\nmanagement of soil nutrients is necessary to grow crops faster, stronger and to\nproduce greater yields. Nitrogen, the most important nutrient, is responsible for\nleaf growth and green leaves. Phosphorus (P) the second important nutrient is\nthe major constituent of plant genes/nuclear material and is important for seed\ndevelopment. Potassium (K) the third important nutrient strengthens the plant.\nThe level of pH controls how well plants utilize the above nutrients available in\nthe soil. So, the management of these three major nutrients along with soil pH is\nan essential part of sustainable crop production. When these nutrients are not at\nthe required level for plant growth, they can be given through fertilizers to get\nhealthy plants and optimum production. Application of fertilizer at quantities\ngreater than or lesser than the required level is a wastage. As such, to determine\nthe amount of fertilizer required for healthy plants and optimum production,\nsoils should be tested for the level of plant nutrients before crop establishment\nThe soil test based fertilizer recommendation programme for food crops in\nSri Lanka was introduced by the Department of Agriculture (DOA) in 1993.\nApplication of fertilizer based on soil test results, prevents the accumulation\nof P and K in the cultivated fields and minimizes the cost of production and\nground water pollutions. Under this programme any farmer can get his soil\nsample analyzed and a site specific P and K fertilizer recommendation be\nobtained for rice, maize and vegetables at a nominal fee of approximately Rs.\n290 (US$ 2). Although farmers can save a substantial amount of money spent\non to fertilizer through this method, still few farmers get their soils tested under\nthis programme due to the following reasons.\ni). Soil samples collected from farmers’ field have to be transported to soil\ntesting laboratories situated in far -away places",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "17a2bdd194792c3e"
+    },
+    {
+      "page": 10,
+      "text": "ii). Twelve soil testing laboratories established island wide do not have enough\nmanpower and capacity to analyse samples from all farmers in Sri Lanka within\na season,\niii). Farmers have to wait for 3 to 4 weeks to get the soil test results.\nTo overcome the above constrains and to encourage farmers to test their soils\nbefore application of fertilizer, an easy and quick method to test soil samples at\nthe field level should be introduced. Use of Soil testing kits, which are used to\ntest soils in the field by other countries, is a better alternative to time consuming\nlab testing. So, if soil testing kits can be used to read the level of soil fertility\nin-situ, it will be helpful for Sri Lankan farmers to decide the level of lime, P\nand K needed to be applied before they start their cultivation.\nNumbers of soil and plant testing kits are available in the world. Therefore, it is\nnecessary to find out the most suitable test kit that can be used to test different\nsoils found in Sri Lanka and for different crops cultivated by the farmers. To\nfind the most suitable test kit, several soil test kits used in South Asian countries\nwere evaluated over 12 months at Gannoruwa, Batalagoda, Mahailuppallama,\nBandarawela, Makandura, Sitaeliya, Bombuwala Angunakolepelessa,\nThirunnaweli and Kalpitiya research stations for different soils and for different\ncrops. According to the results of the above experiments, the test kit branded\nTranschem was identified as the most suitable test kit for Sri Lankan soils and\nfor food crops grown in Sri Lanka (Figure 1).\nFigure 1. Transchem Soil Testing Kit",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "8e5236972566dafc"
+    },
+    {
+      "page": 11,
+      "text": "2. Use of Transchem soil testing kit to test the\nfertility condition in the soil\nCollection of soil samples, methods of analysis and estimation of lime and\nfertilizer requirement based on the above soil test kit results are given below.\n2.1. Collection and preparation of soil samples\nSince soil samples should represent the whole growing area, samples\nshould be collected as shown in the Figure 2. For every 1 to 3-acre plot, it is\nFigure 2. Collection of soil samples\nrecommended that 10 to 30 samples of soil should be collected. Procedure to\ncollect representative soil samples is given below.\n² Plant residue from the ground.\n² Make a vertical core or thin slice down to the depth that will be ploughed,\nwhich is typically about 6 inches, using a shovel, a garden spade, or a soil\nprobe.\n² Place sample in a clean bucket and mix well. Soil should not be excessively\nwet and a clean bucket without lime, fertilizer, or pesticide residue should\nbe used otherwise it will provide skewed results.\n² Prepare about 500g of sub sample from the above samples. Air dry the\nsample and remove larger particles. Sub sample can be used to determine\nsoil fertility characters by soil testing kit.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "851a7580f3c4e70c"
+    },
+    {
+      "page": 12,
+      "text": "2.2. Determination of soil pH suitable for food crops using\nTranschem soil testing kit\nProcedure to determine soil pH is given below. Procedure is diagrammatically\nshown in the Figure 3\n2ml Reagent No.3\n2 gm soil pH 2 Drops\n2 steel\nspoons\nReagent\nNo.1\nShake & allow to\nsettle for 20 min.\nFigure 3. Schematics diagram for testing soils for pH using Transchem soil testing kit.\n1. Take 5 ml distilled water in glass graduated test tube and add 2 grams (one\nsmall spoon) of the soil sample.\n2. Add 2 level steel spoons of powder from bottle No 1 and mix thoroughly.\nThe test tube is then left to stand with occasional shaking for a maximum\nof 20 minutes, until a clear solution is obtained in the upper half of the test\ntube.\n3. Transfer 2 ml of this clear solution into another small plain glass tube. Add\n2 -3 drops of regent from bottle No 3 and mix gently. Compare the colour\nwith the following chart\nLow (5 or below) Medium (5 -7) High (7 or above)\nFigure 4. Colour Variation for different levels of soil PH",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "64c6a987665c0142"
+    },
+    {
+      "page": 13,
+      "text": "2.3 Determination of phosphorous availability soils using\nTranschem soil testing kit\nProcedure to determine the available P content in the soil is given below.\nProcedure is diagrammatically shown in the Figure 4.\nReagent\nReagent No.10A\nReagent No.9 6 Drops Distilled\nNo.8A 1 spoon water 1-2 ml\n10 ml\nSpecial\nSoil filter\npaper\nMix gently\n2 ml\nMix\nfor 5\nminutes\nA\nmake\nup the\nvolume Add B to A pinch of\nto 10 PO powder\n(V) ml with 4\n10 ml distilled\nwater\nReagent No.11\n2ml B\nFigure 5. Schematics diagram for testing soils for P using Transchem soil testing kit.\n1. Take 10 ml reagent from bottle No 8A in a plastic beaker and add 1 level\nsteel spoon of powder from bottle No 9.\n2. Add 2 steel spoon of soil sample to the above, mix thoroughly for 5 minutes\nand filter through special filter paper provided with the kit.\n3. In a graduated glass test tube take 2 ml filtered solution and add 6 drops of\nreagent from bottle 10A and add 1 -2 ml distilled water and mix gently.\n4. Take 2 ml of reagent from bottle No 11 in another graduated glass tube.\n5. Add a pinch of powder to that with the help of the white needle spoon from\nbottle containing PO powder and mix properly till it gets dissolved.\n6. Add the reagent prepared in step 4 into step 3 test tube and make the\nvolume to 10 ml mark with distilled water.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "766270e2a3b61efe"
+    },
+    {
+      "page": 14,
+      "text": "7. Close mouth of the test tube with rubber cork and mix gently.\n8. After 10 minutes compare the colour developed using the following chart:\nLow Medium High\nFigure 6. Colour variation for different levels of soil phosphorous\n2.4 Determination of available potassium (K) availabitity in\nthe soils using Transchem soil testing kit\nProcedure to determine the exchangeable K content in the soil is given below.\nProcedure is diagrammatically shown in the Figure 5\nReagent No.12\n10 ml\n3 Big Spoons Reagent No.13A\nsoli 4 Drops Reagent No.13B\n4 Drops\nMix\nfor 5\nminutes\n2 ml\nA\n2 ml\nMix for 30\nseconds\n2 ml\nAdd 2 ml B\nA to B Mix\nFigure 7. Schematics diagram for testing soils for K using Transchem soil testing kit.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "c4f9d4ca5bb40ba3"
+    },
+    {
+      "page": 15,
+      "text": "1. Take 10 ml reagent from bottle No 12 in the small plastic beaker and add\nthree spoons of soil using sample big plastic\n2. Mix thoroughly for 5 minutes with glass rod and filter with filter paper.\n3. Collect 2 ml filtrate in a graduated test tube\n4. To a small glass test tube add 4 drops of reagent from bottle No 13 A and\n4 drops of reagent from bottle No 13B and mix for 30 seconds\n5. Add 2 ml of reagent from bottle No 14 to the test tube of step 3 and mix\ngently by inverting the tube once or twice.\n6. Add this mixture to the 2 ml filtrate in the graduated glass tube. Turbidity\nwill develop in the solution.\n7. Transfer this solution to the small plain glass test tube and evaluate colour\nusing the following colour chart.\nLow Medium High\nFigure 8. Colour variation for different levels of soil K",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "383198b43d93ec19"
+    },
+    {
+      "page": 16,
+      "text": "3. Estimation of lime and fertilizer requirement\nfor food crops using the results obtained from\nTranschem soil testing kit\nGiven below are the methods to estimate lime, phosphorous and potassium\nrequirement for food crops grown in soils.\n3.1 Estimation of lime requirement for food crops using the\ninformation collected from Transchem soil testing kit.\nOptimum soil pH range for most of the food crops is 5-5 – 7.0. After testing\nsoils, low pH soils can be ameliorated by adding different sources of lime.\nPulverized limestone is the most common and inexpensive acid neutralizer.\nIf the soil pH is at lower level, it is recommended to add 1250 kg of lime per\nhectare and mix with soil before crop establishment.\n3.2 Estimation of P requirement for food crops using soil P\nlevels determined by Transchem soil testing kit\nPhosphorus fertilizer rates recommended for different crops based on the test\nkit results is given in the Table 1. It is important to apply all P fertilizers at the\ntime of planting or before planting\nTable 1. Phosphorous fertilizer requirement for rice, maize and vegetables based on soil P\navailability data collected from Transchem soil testing kit.\n\n| Soil P levels | Quantity of Triple super pospate (kg/ha) | Quantity of Triple super pospate (kg/ha) | Quantity of Triple super pospate (kg/ha) | Quantity of Triple super pospate (kg/ha) | Quantity of Triple super pospate (kg/ha) | Quantity of Triple super pospate (kg/ha) | Quantity of Triple super pospate (kg/ha) |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| | Rice | Maize | Cabbage | Bean | Tomato | Bitter gourd | Potato |\n| Low (< 5 mg/kg) | 55 | 100 | 270 | 270 | 215 | 225 | 275 |\n| Medium (5 -20 mg/kg) | 30 | 75 | 135 | 135 | 160 | 100 | 135 |\n| High (> 20 mg/kg) | 0 | 50 | 70 | 70 | 85 | 50 | 70 |",
+      "table_count": 1,
+      "extraction_method": "pdfplumber",
+      "content_hash": "8c9e98dd827c84ae"
+    },
+    {
+      "page": 17,
+      "text": "3.3 Estimation of potassium requirement for food crops using\nsoil K levels determined by Transchem soil testing kit.\nPotassium fertilizer rates recommended for different crops based on the test\nkit results are given in the Tables 2 – 4. It is important to apply all Murate of\nPotash fertilizers at the time given in the tables.\nTable2. Potassium fertilizer requirements for rice grown in different agro-ecological zones\nbased on K availability data collected from Transchem soil testing kit.\nTable 3. Potassium fertilizer requirement for maize based on K availability data collected from\nTranschem soil testing kit.\n\n| Soil K levels | Age of the crop (week) | Quantity of Murate of Potash (kg/ha) | Quantity of Murate of Potash (kg/ha) | Quantity of Murate of Potash (kg/ha) | Quantity of Murate of Potash (kg/ha) |\n| --- | --- | --- | --- | --- | --- |\n| | | Dry zone | Dry zone | Wet zone | Wet zone |\n| | | Irrigated paddy fields | Rain-fed paddy fields | Irrigated paddy fields | Rain-fed paddy fields |\n| Low (< 100 ppm) | 2 | 0 | 0 | 0 | 35 |\n| | 4 | 25 | 25 | 25 | 45 |\n| | 6 | 35 | 25 | 25 | 30 |\n| Medium (100 -200 ppm) | 2 | 0 | 0 | 0 | 20 |\n| | 4 | 20 | 20 | 20 | 30 |\n| | 6 | 25 | 20 | 20 | 20 |\n\n| Soil K levels | Time of application | Quantity of MOP (kg/ha) |\n| --- | --- | --- |\n| Low (<100 mg/kg) | Basal | 50 |\n| Medium (100 – 200 mg/kg) | Basal | 35 |",
+      "table_count": 2,
+      "extraction_method": "pdfplumber",
+      "content_hash": "cc2b07adbcd841f8"
+    },
+    {
+      "page": 18,
+      "text": "Table 4. Potassium fertilizer requirement for vegetables based on K availability data collected\nfrom Transchem soil testing kit.\nAt the same time, use the LaMotte plant sap testing kit to determine the nutrient\nrequirement of the crops during the growing period.\n\n| Soil K levels | Time of application | Quantity of MOP (kg/ha) | Quantity of MOP (kg/ha) | Quantity of MOP (kg/ha) | Quantity of MOP (kg/ha) | Quantity of MOP (kg/ha) |\n| --- | --- | --- | --- | --- | --- | --- |\n| | | Cabbage | Bean | Tomato | Bitter gourd | Potato |\n| Low (< 100 mg/kg) | Basal | 75 | 75 | 70 | 60 | 125 |\n| | 3 weeks | 0 | 75 | 0 | 0 | 0 |\n| | 5 weeks | 75 | 0 | 0 | 60 | 125 |\n| | 6 weeks | 0 | 0 | 70 | 0 | 0 |\n| | 8 weeks | 0 | 0 | 0 | 60 | 0 |\n| Medium (100- 200 mg/ kg) | Basal | 40 | 40 | 35 | 30 | 65 |\n| | 3 weeks | 0 | 40 | 0 | 0 | 0 |\n| | 5 weeks | 40 | 0 | 0 | 30 | 65 |\n| | 6 weeks | 0 | 0 | 35 | 0 | 0 |\n| | 8 weeks | 0 | 0 | 0 | 30 | 0 |",
+      "table_count": 1,
+      "extraction_method": "pdfplumber",
+      "content_hash": "f209a8f8deae7354"
+    },
+    {
+      "page": 19,
+      "text": "4.Reference\n² Soil Testing Kit, Instruction Manual, Transchem AGRITECH Pvt Ltd.\n850/2, GIDC Estate, Makarpura, Vadodara, 390010, Gujarat, India\n² Soil test based Fertilizer Recommendations of Department of Agriculture",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "e403e530eac4384e"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "metadata": {
+    "document_id": "doa_ssfr_plant_2018_en",
+    "title": "Site Specific Fertilizer Recommendation (SSFR) Using Plant Test Kit",
+    "source_file": "doa_plant_test_fertilizer_recommendation_en.pdf.pdf",
+    "publisher": "Department of Agriculture Sri Lanka & FAO (TCP/SRL/3606)",
+    "crop": "general",
+    "crops_covered": "rice, maize, vegetables",
+    "language": "en",
+    "document_type": "fertilizer_recommendation",
+    "topic": "plant_sap_fertilizer_recommendation",
+    "region": "Sri Lanka",
+    "zone": "general",
+    "irrigation": "general",
+    "publication_date": "2018",
+    "source_url": "https://doa.gov.lk/fertilizer-recommendation/",
+    "accessed_date": "2026-11-22",
+    "rights": "Official DOA/FAO publication; verify redistribution permissions before public hosting",
+    "status": "current",
+    "notes": "Contains rice and maize sap-testing nitrogen/potassium/phosphorus guidance (2018).",
+    "file_sha256": "db6d582c9df8f415",
+    "document_content_hash": "b226fc72bf5c50ce"
+  },
+  "pages": [
+    {
+      "page": 2,
+      "text": "SITE SPECIFI C FERTILIZER\nRECOMMENDATION (SSFR) USING\nPLANT TEST KIT\nDevelopment of Site Specific Fertilizer Recommendation (SSFR)\nfor Sustainable Food Crop Production\n(FAO - TCP/SRL /3606)\nDepartment of Agriculture\nMinistry of Agriculture\nin colaboration with\nFood and Agriculture Organization\nof the United Nations (FAO)\n2018",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "75892f48f59696ed"
+    },
+    {
+      "page": 4,
+      "text": "Technical Collaboration\nMs. N R N Silva\nMs. K K K Nawaratne\nMr. Ananda Weerawarne\nMs. Dharsani Jayamanne\nMs. Amoda Mayakaduwa\nMs. Upul Ratnayake\nDr. I T Karuneinadhan\nDr. Wasantha Malaviarchchi\nMs. Geethika Rupasinghe\nMr. Thilak Munasinghe\nMs. Kusala Kumuduni\nTechnical Coordination\nMs. Thilini Roshima\nInternational Consultant\nProfessor Mohamed M Hanafi\nProject Coordination and Direction\nDr. Priyantha Weerasinghe\nProject Monitoring and Financing\nFood and Agriculture Organization\nPage Setting\nLiyanage Gothami\nPoorna Daundasekara\nCoverpage\nPoorna Daundasekara\nDesigning\nNational Agriculture Information & Communication Centre\nPrinting\nAgriculture Publication Unit, Gannoruwa",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "5564a50c5478cae4"
+    },
+    {
+      "page": 6,
+      "text": "Contents\nPage\n1 Introduction ....................................................................... 1\n2 Collection of plant samples for sap testing ....................... 2\n3 Extraction of sap for testing .............................................. 3\n4 Testing sap extraction for nitrogen .................................... 4\n5 Nitrogen recommendation for crops based on sap test .....\nresults\n5.1 Recommendation of nitrogen fertilizer for rice based on\nsap test results\n5.2 Recommendation of nitrogen fertilizer for maize based on\nsap test results\n5.3 Recommendation of nitrogen fertilizer for vegetables\nbased on sap test results\n6 Testing sap extraction for potassium ................................ 6\n7 Potassium recommendation for crops based on sap test....\nresults\n8 Testing sap extraction for Phosphorous ............................. 8\n9 Phosphorous recommendation for food crops based on ....\nsap test results\n10 References ......................................................................... 10",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "b0939075ca4b831f"
+    },
+    {
+      "page": 8,
+      "text": "Figures\nPage\nFigure 1 LaMotte plant sap testing kit ..................................... 1\nFigure 2 Colour variation of sap extraction for different ......... 2\nplant nitrogen content\nFigure 3 Colour variation of sap extraction for different ......... 3\nlevels of plant potassium content\nFigure 4 Colour variation of sap extraction for different ........ 4\nlevels of plant phosphorous content\nTables\nTable 1 Nitrogen recommendation for rice crop ..................... 1\nbased on plant sap test results\nTable 2 Nitrogen recommendation for maize crop.................. 2\nbased on plant sap test results\nTable 3 Nitrogen recommendation for vegetable crops .......... 3\nbased on plant sap test results\nTable 4 Potassium recommendation for rice crop ................... 4\nbased on plant sap test results\nTable 5 Potassium recommendation for maize crop ............... 5\nbased on plant sap test results\nTable 6 Potassium recommendation for vegetable ................. 6\ncrops based on plant sap test results\nTable 7 Estimated phosphorous recommendation .................. 7\nfor food crops",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "744b7f9536b3d65d"
+    },
+    {
+      "page": 10,
+      "text": "1. Introduction\nSince general public is highly concerned about the increase in environmental pollution\nand fertilizer prices, efficient utilization of fertilizer should be given the highest\npriority in sustainable agriculture. Therefore, fertilizer application based on plant\ndemand is an important practice in safe use of fertilizer. Plant testing to decide its\nnutrient demand can be done at any time of the growing season. Most of the time\nfarmers examine the crop using the naked eye before applying fertilizer, and plant\ntesting at laboratories rarely done before fertilizer application. This is because; there\nis no regularized mechanism to test plant samples at laboratories belonging to the\nDepartment of Agriculture (DOA). On the other hand farmers are hesitant to test plant\nsamples at Department of Agriculture (DOA) laboratories due to many reasons. i)\nPlant samples collected from their fields have to be transported to testing laboratories\nsituated in far-away places for testing, ii). Twelve soil science laboratories established\nisland wide have not enough man power and capacity to analyse plant samples from\nall farmers in Sri Lanka, iii). Farmers have to wait for 3 to 4 weeks to get plant test\nresults. To overcome the above constrains, a method was developed to analyse the\nsap extracted from leaf tissue of plants which could be utilized to monitor the plants'\nnutrient status. The sap test is based on the nutrient content of the fluid released from\nthe freshly squeezed leaf tissue. This method is faster and less expensive to run than\nthe traditional analysis. Preliminary studies indicate that in other countries this test is\nmore sensitive to changes and it may be possible to detect nutrient imbalances before\nvisual symptoms occur and this practices can be implemented immediately to prevent\nyield loss.\nSeveral plant testing kits are currently available in the world. So, it is necessary to\nfind out the most suitable test kits that can be used to test different crops grown in\nSri Lanka. To identify the most suitable sap testing kit, a widely used plant testing\nkit branded LaMotte (Figure 1) was evaluated over 12 months at Gannoruwa,\nBatalagoda, Mahailuppallama, Bandarawela, Makandura, Sitaeliya, Bombuwala\nAngunakolepelessa, Thirunnaweli and Kalpitiya Research Stations using Rice,\nMaize, and Vegetables as Food Crops under the Development of site-specific fertilizer\nmanagement systems for sustainable crop production project funded by the FAO.\nPlant samples collected from potato, tomato, cabbage, maize, rice, beans and bitter\ngourd in the field treated and non-treated with major nutrients were tested for nutrient\nconcentrations in leaves and stems. Since it gives fair values for N, P and K in plant\nsamples, this plant test kit was selected as a suitable test kit for plant sap testing in Sri\nLanka.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "e5c365d4f1966d46"
+    },
+    {
+      "page": 11,
+      "text": "Figure 1. LaMotte plant sap test Kit\n2. Collecting of plant samples for sap testing\n² Three Three or four leaves and petioles are enough to produce a sufficient\n(essentially stopped expanding in size). Leaves should have changed from\na juvenile light green colour to a dark green colour.\n² Usually about 20 leaves are enough to adequately represent a 5 to 10 acre\nfield, if that field is judged to be uniform.\n² A sub sample of the leaves and petiole pieces should be used for the final\nsample to crush.\n² The leaves and petioles should be cutted in to 1/8 – 1/16 inch parts, chopped\nand mixed.\n² Measurement of the pressed sap nutrient content should be made within one\nor two minutes of pressing.\n² Mortar and pestle can be used to squeeze the sap from the leaves and petiole\npieces of rice and maize.\n3. Extraction of sap for testing\n² Fill the extraction tube (0704) to lower line with the plant parts to be tested.\n² Use a 1 ml pipette (0354) to add 2 ml of universal extracting solution,\nconcentrated (5227).\n² Fill the tube to the upper line with distilled or nitrate free water.\n² Cap and shake vigorously for 5 minutes.Use a sheet of filter paper (0465)\nand the funnel to filter the tissue extract into a clean extraction tube.",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "37ed707d810a90c3"
+    },
+    {
+      "page": 12,
+      "text": "4. Testing sap extraction for nitrogen\n² Use a clean 1 ml pipette (0354) to transfer 1 ml of the filtered tissue extract\nto one of the larger depression of the spot plate (0159). Use the plastic\npipette with cap (0392) to add 10 drops of the nitrate N1 (5146) to the\nfiltrate in the spot plate.\n² Use the 0.5 g spoon (0498) to add 0.5 g of nitrate reagent 2 powder (5147)\nstir thoroughly with the stirring rod (0519).\n² Allow to stand for 5 minutes and observe for colour development.\nDetermine nitrogen content in plant using the following colour chart (Figure 2)\nLaw nitrogen Medium nitrogen High nitrogen\nWhitish pink Light pink Pink\nFigure 2. Colour variation of sap extraction for different levels of plant nitrogen\ncontent\n5. Nitrogen recommendation for crops based on\nsap test results\n5.1 Recommendation of nitrogen fertilizer for rice based on sap test\nresults\nGiven below is the required quantity of urea for rice, based on the above results\n(Table 1). Nitrogen should be applied to rice crop only when tested colour is at\nlow level.\nTable 1. Nitrogen recommendation for rice crop based on plant sap results\n\n| Agro-ecological zone and method of water supply | Quantity of urea recommended based on age of the crop (kg/ha) in week | Quantity of urea recommended based on age of the crop (kg/ha) in week | Quantity of urea recommended based on age of the crop (kg/ha) in week | Quantity of urea recommended based on age of the crop (kg/ha) in week | Quantity of urea recommended based on age of the crop (kg/ha) in week | Quantity of urea recommended based on age of the crop (kg/ha) in week | Quantity of urea recommended based on age of the crop (kg/ha) in week |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| | Week 2 | Week 3 | Week 4 | Week 5 | Week 6 | Week 7 | Week 8 |\n| Dry zone irrigated | 50 | 50 | 75 | 75 | 65 | 65 | 35 |\n| Dry zone rainfed | 30 | 30 | 65 | 65 | 50 | 50 | 30 |\n| Wet zone irrigated | 20 | 20 | 55 | 55 | 45 | 45 | 20 |\n| Wet zone rainfed | 25 | 25 | 30 | 30 | 25 | 25 | 20 |",
+      "table_count": 1,
+      "extraction_method": "pdfplumber",
+      "content_hash": "d98b7a1a97bbd07a"
+    },
+    {
+      "page": 13,
+      "text": "5.2 Recommendation of nitrogen fertilizer for maize based on plant sap\ntest results\nPlant testing should be carried out every week to determine the nitrogen\nequirement of the maize crop as well. Given below is the required quantity of\nurea for maize crop based on the sap test results (Table 2). Nitrogen should be\napplied to maize crop only when tested colour is at low level.\nTable 2. Nitrogen recommendation for maize crop based on plant sap test\nresults\n5.3 Recommendation of nitrogen fertilizer for vegetables based on sap test\nresults\nPlant sap testing should be carried out for vegetables every week to determine\nthe nitrogen requirement. Given below is the required quantity of urea for\nvegetables based on the above results (Table 3). It is difficult to observe low\nlevel of nitrogen in vegetable crops. Therefore, nitrogen should be applied to\nvegetable crops only when tested colour is at medium level\nTable 3. Nitrogen recommendation for vegetable crops based on plant sap test\nresults\n\n| Age of the crop (Week) | Quantity of Urea recommended (Kg/ha) |\n| --- | --- |\n| 2 | 250 |\n| 3 | 250 |\n| 4 | 250 |\n| 5 | 250 |\n\n| Age of the crop (Week) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) |\n| --- | --- | --- | --- | --- | --- |\n| | Bean | Tomato | Potato | Cabbage | Bitter gourd |\n| 2 | 110 | 65 | 110 | 110 | 35 |\n| 3 | 110 | 65 | 110 | 110 | 35 |\n| 4 | 110 | 65 | 165 | 110 | 35 |\n| 5 | - | 65 | - | - | 35 |\n| 6 | - | 65 | - | - | 35 |\n| 7 | - | - | - | - | 35 |\n| 8 | - | - | - | - | 35 |\n| 9 | - | - | - | - | 35 |\n| 10 | - | - | - | - | 35 |\n| 11 | - | - | - | - | 35 |\n| 12 | - | - | - | - | 35 |\n| 13 | - | - | - | - | 35 |",
+      "table_count": 2,
+      "extraction_method": "pdfplumber",
+      "content_hash": "ae7d32ad54052424"
+    },
+    {
+      "page": 14,
+      "text": "6. Testing sap extraction for Pottasium\n² Fill the Potash A tube (0254) to the lower line with the filtrated tissue extract\n² Add one potassium reagent B tablet (5161A), Cap and shake until tablet\ndissolves.\n² Use the transfer pipette (0364) to add potassium reagent C (5162) until the\ntube is filled to the upper line. Allow the Potassium reagent C to run slowly\ndown the side of the tube. Swirl the tube gently to mix.\n² Determine the potassium content in plants using the colour of the filtrate.\nNo precipitation Medium precipitation High precipitation\nLow potassium Medium potassium High potassium\nFigure 3. Colour variation of sap extract for different levels of plant potassium\n7. Potassium recommendation for food crops based on\nsap test results\nPlant sap testing should be carried out every week to determine the potassium\nrequirement of food crops.\n7.1 Recommendation of nitrogen fertilizer for vegetables based on sap test\nresults\nGiven below is the required quantity of MOP for rice, based on the above\nresults (Table 4). The MOP should be applied to rice only when tested colour\nis at low potassium",
+      "table_count": 0,
+      "extraction_method": "pdfplumber",
+      "content_hash": "06517ee19532ebf1"
+    },
+    {
+      "page": 15,
+      "text": "Table 4. Potassium recommendation for rice based on plant sap results\n7.2 Potassium recommendation for maize based on sap test results\nMuriate of potash (MOP) should be applied to maize crop only when tested\ncolour is at medium level. Rate of application of MOP is given in the Table 5.\nTable 5. Potassium recommendation for maize crop based on plant sap test\nresults\n7.3 Potassium recommendation for vegetable based on sap test results\nMuriate of potash should be applied to vegetable crop only when tested colour\nis at low level. Rate of application of MOP is given in the Table 6.\nTable 6. Potassium MOP recommendation for vegetable crops based on plant\nsap test results\n\n| Agro-ecological zone and method of water supply | Quantity of (kg/ha) of MOP recommended at different age of the crop | Quantity of (kg/ha) of MOP recommended at different age of the crop | Quantity of (kg/ha) of MOP recommended at different age of the crop | Quantity of (kg/ha) of MOP recommended at different age of the crop | Quantity of (kg/ha) of MOP recommended at different age of the crop | Quantity of (kg/ha) of MOP recommended at different age of the crop |\n| --- | --- | --- | --- | --- | --- | --- |\n| | Week 2 | Week 3 | Week 4 | Week 5 | Week 6 | Week 7 |\n| Dry zone irrigated | 25 | 25 | 25 | 35 | 35 | 35 |\n| Dry zone rainfed | 25 | 25 | 25 | 25 | 25 | 25 |\n| Wet zone irrigated | 25 | 25 | 25 | 25 | 25 | 25 |\n| Wet zone rainfed | 235 | 35 | 45 | 45 | 30 | 30 |\n\n| Age of the crop (Week) | Quantity of MOP recommended (Kg/ha) |\n| --- | --- |\n| 2 | 50 |\n| 3 | 50 |\n| 4 | 50 |\n| 5 | 50 |\n\n| Age of the crop (Week) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) | Quantity of urea recommended for vegetable crops (kg/ha) |\n| --- | --- | --- | --- | --- | --- |\n| | Bean | Tomato | Potato | Cabbage | Bitter gourd |\n| 2 | 75 | 65 | 125 | 75 | 25 |\n| 3 | 75 | 65 | 125 | 75 | 25 |\n| 4 | - | 65 | 125 | 75 | 25 |\n| 5 | - | 65 | - | 75 | 25 |\n| 6 | - | 65 | - | 75 | 25 |\n| 7 | - | - | - | - | 25 |\n| 8 | - | - | - | - | 25 |\n| 9 | - | - | - | - | 25 |\n| 10 | - | - | - | - | 25 |\n| 11 | - | - | - | - | 25 |\n| 12 | - | - | - | - | 25 |\n| 13 | - | - | - | - | 25 |",
+      "table_count": 3,
+      "extraction_method": "pdfplumber",
+      "content_hash": "b3a9ecbd10c1c514"
+    },
+    {
+      "page": 16,
+      "text": "8. Testing sap extraction for Phosphorous\n² Fill the Phosphorous B tube (0244) to the line with the filtered tissue extract.\n² Use the glass pipette with screw cap (0341) to add 6 drop of Phosphorous\nReagent N0. 2 (5156) to the tube containing the filtrate.\n² Add one Phosphorous test tablet (5706 A). Cap and shake until tablet\ndissolves.\n² Note the colour quickly.\n² Estimate the phosphorus content in the plant as given colour chart\nLow phosphorous Low phosphorous High phosphorous\nLight blue Average blue Deep blue\nFigure 4. Colour variation of sap extraction for different levels of plant\nphosphorous content\n9. Phosphorous recommendation for food crops based on sap\ntest results\nWhen phosphorous is at low level TSP applicationbasal isessential for the next\ncrop Applicationrate should be done as basal and given below (Table 7).\nTable 7. Estimated phosphorous (kg/ha) fertilizer recommendation for food crop\n10. References\nTesting procedure for plant sap, LaMotte Plant tissue kit, nitrate, phosphorous\nand potassium, LaMotte Company, P O Box 329, Chestertown, Maryland,\n21620, USA\n\n| Soil P levels | Quantity of TSP recommendation crops (kg/ha) | Quantity of TSP recommendation crops (kg/ha) | Quantity of TSP recommendation crops (kg/ha) | Quantity of TSP recommendation crops (kg/ha) | Quantity of TSP recommendation crops (kg/ha) | | |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| | Paddy | Maize | Cabbage | Been | Tomato | Bitter gourd | Potato |\n| Low | 55 | 100 | 270 | 270 | 215 | 225 | 275 |",
+      "table_count": 1,
+      "extraction_method": "pdfplumber",
+      "content_hash": "a131d24229c92125"
+    }
+  ]
+}

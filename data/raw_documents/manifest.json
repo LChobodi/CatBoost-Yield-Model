@@ -1,0 +1,42 @@
+{
+  "doa_soil_test_fertilizer_recommendation_2020_en.pdf.pdf": {
+    "document_id": "doa_ssfr_soil_2018_en",
+    "title": "Site Specific Fertilizer Recommendation (SSFR) Using Soil Test Kit",
+    "source_file": "doa_soil_test_fertilizer_recommendation_2020_en.pdf.pdf",
+    "publisher": "Department of Agriculture Sri Lanka & FAO (TCP/SRL/3606)",
+    "crop": "general",
+    "crops_covered": "food crops, vegetables, rice, maize",
+    "language": "en",
+    "document_type": "soil_fertilizer",
+    "topic": "soil_test_fertilizer_recommendation",
+    "region": "Sri Lanka",
+    "zone": "general",
+    "irrigation": "general",
+    "publication_date": "2018",
+    "source_url": "https://doa.gov.lk/fertilizer-recommendation/",
+    "accessed_date": "2026-11-22",
+    "rights": "Official DOA/FAO publication; verify redistribution permissions before public hosting",
+    "status": "current",
+    "notes": "Filename contains 2020 but title page states 2018 (FAO-TCP/SRL/3606)."
+  },
+  "doa_plant_test_fertilizer_recommendation_en.pdf.pdf": {
+    "document_id": "doa_ssfr_plant_2018_en",
+    "title": "Site Specific Fertilizer Recommendation (SSFR) Using Plant Test Kit",
+    "source_file": "doa_plant_test_fertilizer_recommendation_en.pdf.pdf",
+    "publisher": "Department of Agriculture Sri Lanka & FAO (TCP/SRL/3606)",
+    "crop": "general",
+    "crops_covered": "rice, maize, vegetables",
+    "language": "en",
+    "document_type": "fertilizer_recommendation",
+    "topic": "plant_sap_fertilizer_recommendation",
+    "region": "Sri Lanka",
+    "zone": "general",
+    "irrigation": "general",
+    "publication_date": "2018",
+    "source_url": "https://doa.gov.lk/fertilizer-recommendation/",
+    "accessed_date": "2026-11-22",
+    "rights": "Official DOA/FAO publication; verify redistribution permissions before public hosting",
+    "status": "current",
+    "notes": "Contains rice and maize sap-testing nitrogen/potassium/phosphorus guidance (2018)."
+  }
+}

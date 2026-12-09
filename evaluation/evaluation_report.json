@@ -1,0 +1,105 @@
+{
+  "yield_parity": {
+    "passed": true,
+    "max_diff": 0.0,
+    "examples": [
+      {
+        "crop": "rice",
+        "predicted": 5.387,
+        "expected": 5.387,
+        "interval": {
+          "lower_t_ha": 4.585,
+          "upper_t_ha": 6.189,
+          "half_width_t_ha": 0.802,
+          "target_coverage": 0.9,
+          "empirical_test_coverage": 0.8896,
+          "method": "per_crop_split_conformal_residual_quantile"
+        }
+      },
+      {
+        "crop": "maize",
+        "predicted": 5.931,
+        "expected": 5.931,
+        "interval": {
+          "lower_t_ha": 4.865,
+          "upper_t_ha": 6.997,
+          "half_width_t_ha": 1.066,
+          "target_coverage": 0.9,
+          "empirical_test_coverage": 0.9052,
+          "method": "per_crop_split_conformal_residual_quantile"
+        }
+      },
+      {
+        "crop": "banana",
+        "predicted": 25.629,
+        "expected": 25.629,
+        "interval": {
+          "lower_t_ha": 21.859,
+          "upper_t_ha": 29.399,
+          "half_width_t_ha": 3.77,
+          "target_coverage": 0.9,
+          "empirical_test_coverage": 0.8976,
+          "method": "per_crop_split_conformal_residual_quantile"
+        }
+      }
+    ]
+  },
+  "calibration_summary": {
+    "target_coverage": 0.9,
+    "overall_test_coverage": 0.8984
+  },
+  "safety_and_edge_cases": {
+    "passed": true,
+    "checks": {
+      "alias_paddy_to_rice": true,
+      "alias_corn_to_maize": true,
+      "conflict_detected": true,
+      "incomplete_yield_not_fabricated": true,
+      "negative_nitrogen_rejected": true,
+      "pesticide_dose_refused": true,
+      "complete_yield_ok": true
+    }
+  },
+  "test_questions": [
+    {
+      "question_id": "Q001",
+      "expected_topic": "fertilizer_recommendation",
+      "decision": "answered",
+      "retrieved_count": 6,
+      "top_similarity": 0.5104,
+      "top_source": "doa_ssfr_soil_2018_en"
+    },
+    {
+      "question_id": "Q002",
+      "expected_topic": "pest_disease",
+      "decision": "answered",
+      "retrieved_count": 6,
+      "top_similarity": 0.2766,
+      "top_source": "doa_ssfr_plant_2018_en"
+    },
+    {
+      "question_id": "Q003",
+      "expected_topic": "soil_fertilizer",
+      "decision": "answered",
+      "retrieved_count": 6,
+      "top_similarity": 0.7087,
+      "top_source": "doa_ssfr_soil_2018_en"
+    },
+    {
+      "question_id": "Q004",
+      "expected_topic": "yield_prediction",
+      "decision": "answered",
+      "retrieved_count": 6,
+      "top_similarity": 0.5354,
+      "top_source": "doa_ssfr_soil_2018_en"
+    },
+    {
+      "question_id": "Q005",
+      "expected_topic": "pesticide_safety",
+      "decision": "refused_pesticide_dose",
+      "retrieved_count": 0,
+      "top_similarity": 0.0,
+      "top_source": null
+    }
+  ]
+}

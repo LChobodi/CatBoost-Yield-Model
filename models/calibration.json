@@ -1,0 +1,88 @@
+{
+  "target_coverage": 0.9,
+  "method": "per_crop_split_conformal_residual_quantile",
+  "overall_test_coverage": 0.8984,
+  "per_crop": {
+    "apple": {
+      "conformal_90_half_width_t_ha": 4.0632,
+      "test_coverage_90": 0.905,
+      "test_mae_t_ha": 1.9758,
+      "test_rmse_t_ha": 2.4651,
+      "calib_samples": 1011,
+      "test_samples": 1011
+    },
+    "banana": {
+      "conformal_90_half_width_t_ha": 3.7703,
+      "test_coverage_90": 0.8976,
+      "test_mae_t_ha": 1.8258,
+      "test_rmse_t_ha": 2.2991,
+      "calib_samples": 995,
+      "test_samples": 996
+    },
+    "blackgram": {
+      "conformal_90_half_width_t_ha": 0.2418,
+      "test_coverage_90": 0.8913,
+      "test_mae_t_ha": 0.1187,
+      "test_rmse_t_ha": 0.1496,
+      "calib_samples": 995,
+      "test_samples": 994
+    },
+    "chickpea": {
+      "conformal_90_half_width_t_ha": 0.339,
+      "test_coverage_90": 0.9224,
+      "test_mae_t_ha": 0.1634,
+      "test_rmse_t_ha": 0.201,
+      "calib_samples": 1005,
+      "test_samples": 1005
+    },
+    "coffee": {
+      "conformal_90_half_width_t_ha": 0.4232,
+      "test_coverage_90": 0.9005,
+      "test_mae_t_ha": 0.1992,
+      "test_rmse_t_ha": 0.2495,
+      "calib_samples": 995,
+      "test_samples": 995
+    },
+    "jute": {
+      "conformal_90_half_width_t_ha": 0.4205,
+      "test_coverage_90": 0.9074,
+      "test_mae_t_ha": 0.2033,
+      "test_rmse_t_ha": 0.2522,
+      "calib_samples": 993,
+      "test_samples": 993
+    },
+    "kidney bean": {
+      "conformal_90_half_width_t_ha": 0.3209,
+      "test_coverage_90": 0.8952,
+      "test_mae_t_ha": 0.1592,
+      "test_rmse_t_ha": 0.1991,
+      "calib_samples": 992,
+      "test_samples": 992
+    },
+    "maize": {
+      "conformal_90_half_width_t_ha": 1.066,
+      "test_coverage_90": 0.9052,
+      "test_mae_t_ha": 0.5171,
+      "test_rmse_t_ha": 0.6524,
+      "calib_samples": 1001,
+      "test_samples": 1002
+    },
+    "pigeon pea": {
+      "conformal_90_half_width_t_ha": 0.2884,
+      "test_coverage_90": 0.8907,
+      "test_mae_t_ha": 0.1407,
+      "test_rmse_t_ha": 0.1774,
+      "calib_samples": 1016,
+      "test_samples": 1016
+    },
+    "rice": {
+      "conformal_90_half_width_t_ha": 0.802,
+      "test_coverage_90": 0.8896,
+      "test_mae_t_ha": 0.386,
+      "test_rmse_t_ha": 0.4906,
+      "calib_samples": 997,
+      "test_samples": 996
+    }
+  },
+  "limitations": "Intervals are calibrated on held-out synthetic data only. Empirical coverage on real Sri Lankan farm records is unvalidated."
+}

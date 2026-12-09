@@ -1,0 +1,28 @@
+{
+  "crop_to_code": {
+    "apple": 0,
+    "banana": 1,
+    "blackgram": 2,
+    "chickpea": 3,
+    "coffee": 4,
+    "jute": 5,
+    "kidney bean": 6,
+    "maize": 7,
+    "pigeon pea": 8,
+    "rice": 9
+  },
+  "code_to_crop": {
+    "0": "apple",
+    "1": "banana",
+    "2": "blackgram",
+    "3": "chickpea",
+    "4": "coffee",
+    "5": "jute",
+    "6": "kidney bean",
+    "7": "maize",
+    "8": "pigeon pea",
+    "9": "rice"
+  },
+  "dtype": "int",
+  "model_version": "smart_agri_yield_v1"
+}
